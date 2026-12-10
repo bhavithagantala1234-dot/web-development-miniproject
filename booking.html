@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking - Explore India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h2>Explore India</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="packages.html">Packages</a>
+        <a class="active" href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<section class="page-banner">
+    <h1>Book Your Trip</h1>
+    <p>Plan your next holiday with us</p>
+</section>
+<section class="content">
+    <form class="booking-form" action="#" method="get">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter your email" required>
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter your phone number" required>
+        <label>Select Destination</label>
+        <select required>
+            <option value="">Choose a destination</option>
+            <option>Goa</option>
+            <option>Manali</option>
+            <option>Kerala</option>
+            <option>Agra</option>
+            <option>Jaipur</option>
+            <option>Varanasi</option>
+        </select>
+        <label>Travel Date</label>
+        <input type="date" required>
+        <label>Number of Travellers</label>
+        <input type="number" min="1" placeholder="Number of people" required>
+        <button type="submit" class="btn">Submit Booking</button>
+    </form>
+</section>
+<footer>
+    <p>© 2026 Explore India. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
